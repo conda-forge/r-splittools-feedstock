@@ -3,7 +3,7 @@
 
 package:
   name: r-splittools
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d7b0fce80cc76f031e5b5f7e431a00b96cad772735b2a6df36e2147c6fcca9e2
 
 build:
-  number: 3
+  number: 4
   noarch: generic
   rpaths:
     - lib/R/lib/
